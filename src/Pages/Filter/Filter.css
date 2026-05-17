@@ -1,0 +1,42 @@
+.filter-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.filter-controls {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.filter-controls label {
+    display: block;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--texto-principal);
+    text-shadow: var(--sombra-neon-verde);
+}
+
+.species-select {
+    padding: 12px 24px;
+    font-size: 1.1rem;
+    background-color: var(--fondo-superficie);
+    color: var(--texto-principal);
+    border: 2px solid var(--neon-verde);
+    border-radius: 10px;
+    min-width: 300px;
+    cursor: pointer;
+    transition: box-shadow 0.3s ease;
+}
+
+.species-select:focus {
+    outline: none;
+    box-shadow: var(--sombra-neon-verde);
+}
+
+@media (max-width: 768px) {
+    .species-select {
+        min-width: 100%;
+    }
+}

@@ -1,0 +1,98 @@
+:root {
+
+  --fondo-principal: #0f1535;
+  --fondo-superficie: #0a0e27;
+  --fondo-card: #0f1535;
+
+  --texto-principal: #e2e8f0;
+  --texto-secundario: #94a3b8;
+  --texto-muted: #64748b;
+
+  --neon-cyan: #00ffff;
+  --neon-magenta: #ff00ff;
+  --neon-verde: #39ff14;
+  --neon-amarillo: #ffe700;
+  --neon-azul: #0080ff;
+  --neon-rojo: #ff2d6a;
+
+  --neon-cyan-fondo: rgba(0, 255, 255, 0.1);
+  --neon-cyan-borde: rgba(0, 255, 255, 0.4);
+
+  --neon-gris-fondo: rgba(52, 56, 62, 0.6);
+  --neon-gris-borde: rgba(30, 27, 27, 0.525);
+
+  --neon-verde-fondo: rgba(18, 94, 4, 0.6);
+  --neon-verde-borde: rgba(57, 255, 20, 0.4);
+
+  --neon-rojo-fondo: rgba(150, 12, 51, 0.6);
+  --neon-rojo-borde: rgba(255, 45, 106, 0.4);
+
+  --sombra-general: 0 10px 8px rgba(0, 0, 0, 0.70);
+  --sombra-neon-cyan: 0 0 8px rgba(0, 255, 255, 0.80), 0 0 20px rgba(0, 255, 255, 0.35);
+  --sombra-neon-verde: 0 0 8px rgba(39, 206, 10, 0.80), 0 0 20px rgba(57, 255, 20, 0.35);
+  --sombra-neon-magenta: 0 0 8px rgba(255, 0, 255, 0.80), 0 0 20px rgba(255, 0, 255, 0.35);
+  --sombra-neon-amarillo: 0 0 8px rgba(255, 231, 0, 0.80), 0 0 20px rgba(255, 231, 0, 0.35);
+
+  --sombra-texto-negra: 0 0 4px #000000, 0 0 4px #000000;
+
+  --fuente-titulos: 'Orbitron', system-ui, -apple-system, sans-serif;
+  --fuente-principal: system-ui, -apple-system, sans-serif;
+
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 18px;
+  line-height: 1.45;
+  font-family: var(--fuente-principal);
+  color: var(--texto-principal);
+  background: var(--fondo-principal);
+  letter-spacing: 0.18px;
+  color-scheme: dark;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  text-shadow: var(--sombra-general);
+  color: var(--texto-principal);
+  font-family: var(--fuente-titulos);
+}
+
+.no-results {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--texto-secundario);
+  padding: 80px 20px;
+  margin: 50px;
+}
+
+.characters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+@media (max-width: 768px) {
+  .characters-grid {
+    gap: 20px;
+  }
+
+  .page-title {
+    font-size: 2.1rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  body {
+    font-size: 16px;
+  }
+}

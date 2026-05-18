@@ -1,13 +1,14 @@
 # Rick & Morty - React App
 
-Aplicación web tipo SPA (Single Page Application) desarrollada en React que consume la API pública de Rick and Morty para explorar y filtrar los personajes de la serie.
+Aplicación web desarrollada en React que consume la API pública de Rick and Morty. Permite explorar, buscar y filtrar los personajes de la serie.
+
 ---
 
 ## Tecnologías utilizadas
 
-- React
+- React + Vite
 - React Router DOM
-- Vite
+- JavaScript (ES6+)
 - CSS puro
 - Rick and Morty API — https://rickandmortyapi.com/
 ---
@@ -15,7 +16,7 @@ Aplicación web tipo SPA (Single Page Application) desarrollada en React que con
 ## Instalación y ejecución
 
 ### Requisitos previos
-- Node.js versión 18 o superior
+- Node.js (versión 18 o superior)
 - npm
 
 ### Pasos
@@ -23,20 +24,24 @@ Aplicación web tipo SPA (Single Page Application) desarrollada en React que con
 1. Clona el repositorio:
 ```bash
    git clone https://github.com/Camila-1706/RickAndMorty_ReactApp
+``` 
+
+2. Ingresa a la carpeta del proyecto:
+```bash
    cd RickAndMortyApp
 ```
 
-2. Instala las dependencias: 
+3. Instala las dependencias: 
 ```bash
    npm install
 ```
 
-3. Inicia el servidor de desarrollo:
+4. Inicia el servidor de desarrollo:
 ```bash
    npm run dev
 ```
 
-4. Abre en el navegador: `http://localhost:5173`
+5. Abre en el navegador: `http://localhost:5173`
 
 ---
 
@@ -51,3 +56,5 @@ Aplicación web tipo SPA (Single Page Application) desarrollada en React que con
 - Vista de detalle individual de cada personaje
 - Estados de carga y manejo de errores con botón de reintentar
 - Diseño responsivo para móvil, tablet y escritorio
+
+---
